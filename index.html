@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر السيدات | الرئيسية</title>
+  <meta name="description" content="متجر سيدات احترافي: أزياء رياضية، لانجري، مكملات، أدوات رياضية، تجميل، إكسسوارات." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="https://fav.farm/👗">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">متجر<span>السيدات</span></a>
+      <nav class="navbar" id="navbar">
+        <button class="nav-toggle" id="navToggle" aria-label="قائمة">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li class="has-sub">
+            <a href="#!" aria-haspopup="true">الأزياء الرياضية</a>
+            <ul class="sub">
+              <li><a href="#section-pants" data-filter="بنطلونات">بنطلونات</a></li>
+              <li><a href="#section-tees" data-filter="تيشيرتات">تيشيرتات</a></li>
+              <li><a href="#section-shoes" data-filter="كوتشيات">كوتشيات</a></li>
+            </ul>
+          </li>
+          <li><a href="#section-lingerie" data-filter="اللانجري">اللانجري</a></li>
+          <li><a href="#section-pyjamas" data-filter="البيجامات">البيجامات</a></li>
+          <li><a href="#section-supps" data-filter="المكملات الغذائية">المكملات الغذائية</a></li>
+          <li><a href="#section-access" data-filter="الإكسسوارات">الإكسسوارات</a></li>
+          <li><a href="#section-gear" data-filter="الأدوات الرياضية">الأدوات الرياضية</a></li>
+          <li><a href="#section-beauty" data-filter="مستحضرات التجميل">مستحضرات التجميل</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+      <div class="icons">
+        <button id="searchBtn" aria-label="بحث">🔍</button>
+        <a href="#!" class="cart" aria-label="السلة">🛒<span id="cartCount">0</span></a>
+        <a href="#!" class="account" aria-label="حسابي">👤</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Bar -->
+  <div class="searchbar" id="searchBar">
+    <input type="text" id="searchInput" placeholder="ابحث عن منتج..." />
+    <button id="searchClose" aria-label="إغلاق">✕</button>
+  </div>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>مجموعة الصيف وصلت 🔥</h1>
+        <p>أزياء رياضية وعروض خاصة على المكملات والتجميل.</p>
+        <a class="btn" href="#products">تسوق الآن</a>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=1200&auto=format&fit=crop" alt="عروض المتجر" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Category Cards -->
+  <section class="quick-cards container" id="quick">
+    <a class="card" data-filter="اللانجري" href="#products">
+      <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800&auto=format&fit=crop" alt="لانجري" />
+      <span>لانجري</span>
+    </a>
+    <a class="card" data-filter="الأزياء الرياضية" href="#products">
+      <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&w=800&auto=format&fit=crop" alt="سبورت" />
+      <span>سبورت</span>
+    </a>
+    <a class="card" data-filter="المكملات الغذائية" href="#products">
+      <img src="https://images.unsplash.com/photo-1517963628607-235ccdd5476b?q=80&w=800&auto=format&fit=crop" alt="مكملات" />
+      <span>مكملات</span>
+    </a>
+    <a class="card" data-filter="مستحضرات التجميل" href="#products">
+      <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=800&auto=format&fit=crop" alt="تجميل" />
+      <span>تجميل</span>
+    </a>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products container" id="products">
+    <div class="section-head">
+      <h2>منتجات مختارة</h2>
+      <div class="actions">
+        <button class="btn-outline" data-action="view-all">عرض الكل</button>
+      </div>
+    </div>
+    <div class="grid" id="productGrid">
+      <!-- JS will render products here -->
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about container" id="about">
+    <h2>من نحن</h2>
+    <p>نحن متجر سيدات متخصص في كل ما يهم المرأة: أزياء رياضية، لانجري، تجميل، مكملات، أدوات رياضية وإكسسوارات—بجودة عالية وأسعار منافسة.</p>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact container" id="contact">
+    <h2>تواصل معنا</h2>
+    <p>يسعدنا تواصلكم عبر الواتساب أو الهاتف لأي استفسار أو طلبات خاصة.</p>
+    <div class="contact-actions">
+      <a class="btn" href="https://wa.me/201000000000?text=مرحبا%20اريد%20الاستفسار%20عن%20منتج" target="_blank" rel="noopener">تواصل واتساب</a>
+      <a class="btn-outline" href="tel:+201000000000">اتصال هاتفي</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> متجر السيدات. كل الحقوق محفوظة.</p>
+      <div class="footer-links">
+        <a href="#about">من نحن</a>
+        <a href="#contact">الدعم</a>
+        <a href="#!">سياسة الخصوصية</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp / Phone -->
+  <a class="fab fab-wa" href="https://wa.me/201000000000?text=مرحبا%20اريد%20الشراء" target="_blank" rel="noopener" aria-label="واتساب">🟢</a>
+  <a class="fab fab-call" href="tel:+201000000000" aria-label="اتصال">📞</a>
+
+  <script src="app.js"></script>
+</body>
+</html>

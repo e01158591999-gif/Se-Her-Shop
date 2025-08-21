@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صفحة المنتج | متجر السيدات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="https://fav.farm/🛍️">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">متجر<span>السيدات</span></a>
+      <a href="index.html" class="back">← رجوع</a>
+      <div class="icons">
+        <a href="#!" class="cart" aria-label="السلة">🛒<span id="cartCount">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container product-page">
+    <div class="product-gallery">
+      <img id="prodImg" alt="صورة المنتج" />
+    </div>
+    <div class="product-info">
+      <h1 id="prodName">اسم المنتج</h1>
+      <p class="price"><span id="prodPrice">0</span> ج.م</p>
+      <p id="prodDesc" class="desc"></p>
+
+      <div class="cta">
+        <button id="addToCart" class="btn">أضف للسلة</button>
+        <a id="waOrder" class="btn-outline" target="_blank" rel="noopener">اطلب واتساب</a>
+      </div>
+
+      <div class="meta">
+        <span id="prodCat" class="tag"></span>
+        <span id="prodSku" class="sku"></span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> متجر السيدات.</p>
+    </div>
+  </footer>
+
+  <a class="fab fab-wa" href="https://wa.me/201000000000?text=مرحبا%20اريد%20الشراء" target="_blank" rel="noopener" aria-label="واتساب">🟢</a>
+  <a class="fab fab-call" href="tel:+201000000000" aria-label="اتصال">📞</a>
+
+  <script src="app.js"></script>
+</body>
+</html>
